@@ -1,0 +1,23 @@
+{
+  "name": "meta-api-explorer",
+  "version": "3.0.0",
+  "description": "MCP server — Meta Graph API v25.0 multi-brand analytics pipeline for Instagram + Facebook extraction",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
